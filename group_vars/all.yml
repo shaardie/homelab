@@ -1,0 +1,13 @@
+---
+# Hybrid post-quantum key exchange first, classical algorithms remain as
+# fallback for older clients. Requires OpenSSH >= 9.9 on every host using the
+# secure_sshd role: older sshd rejects the unknown algorithm names and fails to
+# restart.
+sshd_keyexchange_algorithms:
+  - mlkem768x25519-sha256
+  - sntrup761x25519-sha512
+  - diffie-hellman-group-exchange-sha256
+  - diffie-hellman-group16-sha512
+  - ecdh-sha2-nistp521
+  - ecdh-sha2-nistp384
+  - ecdh-sha2-nistp256
