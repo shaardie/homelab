@@ -40,7 +40,7 @@ services:
       - internal
 
   webserver:
-    image: ghcr.io/paperless-ngx/paperless-ngx:3.6.0
+    image: ghcr.io/paperless-ngx/paperless-ngx:3.6.2
     restart: unless-stopped
     depends_on:
       - broker
@@ -63,7 +63,7 @@ services:
       - internal
 
   gotenberg:
-    image: docker.io/gotenberg/gotenberg:9.13
+    image: docker.io/gotenberg/gotenberg:9.16
     restart: unless-stopped
 
     # The gotenberg chromium route is used to convert .eml files. We do not

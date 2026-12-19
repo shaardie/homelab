@@ -10,7 +10,7 @@ services:
       - proxy
   deezer-downloader:
     #https://github.com/kmille/deezer-downloader
-    image: kmille2/deezer-downloader:latest@sha256:3286e91b78463018003255d873c95f88685d4c9b6f09835e6fef742dc598db2f
+    image: kmille2/deezer-downloader:latest@sha256:4f3218b96778ead9c0e7535f847b9762677ebc115844356cf99ae4b87ccee255
     restart: unless-stopped
     env_file:
       - docker-compose.env
