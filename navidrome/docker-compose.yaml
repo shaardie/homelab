@@ -1,7 +1,7 @@
 services:
   navidrome:
     # https://github.com/navidrome/navidrome
-    image: deluan/navidrome:0.65.0
+    image: deluan/navidrome:0.66.0
     restart: unless-stopped
     volumes:
       - "data:/data"
@@ -10,7 +10,7 @@ services:
       - proxy
   deezer-downloader:
     #https://github.com/kmille/deezer-downloader
-    image: kmille2/deezer-downloader:latest@sha256:4f3218b96778ead9c0e7535f847b9762677ebc115844356cf99ae4b87ccee255
+    image: kmille2/deezer-downloader:latest@sha256:ae413b0215d82428766c774850b8bad6e2586ca7291614dfd10c182db8ec0d5c
     restart: unless-stopped
     env_file:
       - docker-compose.env
